@@ -936,4 +936,23 @@ footer #socialmedia ul li img {
   border-radius: 50%;
 }
 
+/* Styles the welcome and presentation announcement area. */
+.hotel-announcements {
+  background: #f4f8f9;
+  border-left: 5px solid #0e83a0;
+  margin: 0 0 30px;
+  padding: 22px 28px;
+}
+
+/* Adds spacing below both announcement headings. */
+.hotel-announcements h1,
+.hotel-announcements h2 {
+  margin-bottom: 8px;
+}
+
+/* Adds space above the presentation heading. */
+.hotel-announcements h2 {
+  margin-top: 18px;
+}
+
 /*# sourceMappingURL=style.css.map */
