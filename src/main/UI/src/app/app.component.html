@@ -23,20 +23,49 @@
   <div class="scene" id="welcome">
     <article class="content">
 
- 
+      <!-- Displays the hotel welcome messages and presentation time. -->
+      <section class="hotel-announcements"
+               aria-label="Hotel announcements">
+
+        <h1>Welcome</h1>
+
+        <p *ngFor="let message of welcomeMessages">
+          {{ message }}
+        </p>
+
+        <h2>Online Live Presentation</h2>
+
+        <p>
+          {{ presentationMessage }}
+        </p>
+
+      </section>
 
       <div class="row">
-        <div class=""col-12>
+        <div class="col-12">
           <div class="gallery">
-            <img src="assets/images/intro_room.jpg" alt="Intro Gallery Room Sample Pictures">
-            <img src="assets/images/intro_pool.jpg" alt="Intro Gallery Pool Sample Pictures">
-            <img src="assets/images/intro_dining.jpg" alt="Intro Gallery Dining Sample Pictures">
-            <img src="assets/images/intro_attractions.jpg" alt="Intro Gallery Attractions Sample Pictures">
-            <img class="hidesm" src="assets/images/intro_wedding.jpg" alt="Intro Gallery Dining Sample Pictures">
+            <img src="assets/images/intro_room.jpg"
+                 alt="Intro Gallery Room Sample Pictures">
+
+            <img src="assets/images/intro_pool.jpg"
+                 alt="Intro Gallery Pool Sample Pictures">
+
+            <img src="assets/images/intro_dining.jpg"
+                 alt="Intro Gallery Dining Sample Pictures">
+
+            <img src="assets/images/intro_attractions.jpg"
+                 alt="Intro Gallery Attractions Sample Pictures">
+
+            <img class="hidesm"
+                 src="assets/images/intro_wedding.jpg"
+                 alt="Intro Gallery Dining Sample Pictures">
           </div>
+
           <h1>Book a Room</h1>
-          <form class="form-horizontal" [formGroup]="roomsearch"
-          (ngSubmit)="onSubmit(roomsearch)">
+
+          <form class="form-horizontal"
+                [formGroup]="roomsearch"
+                (ngSubmit)="onSubmit(roomsearch)">
 
             <div class="form-group">
               <label for="checkin" class="col-4">Check-In:</label>
@@ -58,7 +87,7 @@
               </div>
               </form>
 
-        
+
         </div>
       </div>
 
